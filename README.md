@@ -91,9 +91,8 @@ python app.py
 
 ## Links
 
-- Live Demo: [Hugging Face Spaces](#) *(add your link)*
-- Report: `/report/traffic_detection_report.pdf`
-- Notebooks: `/notebooks/`
+- Live Demo: [Hugging Face Spaces](#) *(https://huggingface.co/spaces/Soumya-Nanda/AI-Traffic-Detection-and-Ambulance-Priority)*
+  
 
 ---
 
@@ -101,4 +100,4 @@ python app.py
 
 **Shreeja Saha Roy**  
 B.Tech Computer Science & Engineering, KIIT Bhubaneswar  
-[LinkedIn](https://www.linkedin.com/in/shreeja-saha-roy/) · [GitHub](https://github.com/your-username)
+
